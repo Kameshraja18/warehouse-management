@@ -107,7 +107,6 @@ const productSchema = new mongoose.Schema(
 );
 
 // Indexes
-productSchema.index({ sku: 1 }, { unique: true });
 productSchema.index({ category: 1 });
 productSchema.index({ warehouseId: 1 });
 productSchema.index({ name: 'text', description: 'text' });

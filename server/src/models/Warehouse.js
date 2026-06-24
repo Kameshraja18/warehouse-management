@@ -66,7 +66,6 @@ const warehouseSchema = new mongoose.Schema(
 );
 
 // Indexes
-warehouseSchema.index({ code: 1 });
 warehouseSchema.index({ isActive: 1 });
 
 // Virtual for utilization percentage

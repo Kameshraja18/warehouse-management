@@ -124,7 +124,6 @@ const orderSchema = new mongoose.Schema(
 orderSchema.index({ status: 1 });
 orderSchema.index({ createdAt: -1 });
 orderSchema.index({ customerId: 1 });
-orderSchema.index({ orderNumber: 1 }, { unique: true });
 orderSchema.index({ warehouseId: 1 });
 
 // Auto-generate order number
